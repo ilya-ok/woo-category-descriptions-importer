@@ -1,0 +1,10 @@
+#wcdi-dropzone {
+	border: 1px solid #2271b1;
+	padding: 30px;
+	margin-bottom: 30px;
+}
+#wcdi-dropzone:hover {
+	background-color: #2271b1;
+	color: #fff;
+	cursor: pointer;
+}
